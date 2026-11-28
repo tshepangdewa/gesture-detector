@@ -7,7 +7,7 @@ export default function Hero({ onStart }) {
         Hand gestures recognized instantly
       </h1>
       <p className="hero-description">
-        HandSight recognizes hand gestures in real time directly through your webcam using client-side landmark analysis. High accuracy, zero server latency, and complete privacy.
+        Hand gestures are detected in real time directly through your webcam using client-side landmark analysis. High accuracy, zero server latency, and complete privacy.
       </p>
       <div className="hero-actions">
         <button
