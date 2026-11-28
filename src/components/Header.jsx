@@ -12,7 +12,17 @@ export default function Header({ currentView, onNavigate }) {
           onKeyDown={(e) => e.key === 'Enter' && onNavigate('home')}
           aria-label="Gesture Detector Home"
         >
-          <span className="brand-wordmark">Gesture Detector</span>
+
+<img
+  className="brand-logo"
+  src="/favicon.svg"
+  alt=""
+  width="28"
+  height="28"
+  aria-hidden="true"
+/>
+<span className="brand-wordmark">Gesture Detector</span>
+
         </div>
 
         <nav className="site-nav" aria-label="Main Navigation">
