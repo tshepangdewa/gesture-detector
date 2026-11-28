@@ -24,7 +24,7 @@ export default function Home({ onNavigate }) {
             <div className="step-number">STEP 02</div>
             <h3 className="step-title">Recognize</h3>
             <p className="step-desc">
-              HandSight evaluates spatial vectors and angular relationships relative to the hand's palm axis. Geometric classification resolves the hand configuration into one of eight supported gestures with temporal smoothing to eliminate flicker and spurious triggers.
+            Spatial vectors and angular relationships are evaluated relative to the hand's palm axis. Geometric classification resolves the hand configuration into one of eight supported gestures with temporal smoothing to eliminate flicker and spurious triggers.
             </p>
           </div>
         </div>
